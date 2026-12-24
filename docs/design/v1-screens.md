@@ -29,7 +29,4 @@ Date: 2026-12-14. From the paper sketch and the decisions below.
 - v1 tracks calories, protein, fat, carbs, fibre and sodium. Sodium was added on 2026-12-14; sodium values for Indian dishes are estimates because salt varies by cook.
 - Targets shown as bar + colour + "to go" text.
 - Mistakes fixed by editing an entry's quantity in today's list.
-
-## Open
-
-- Does setting a quantity to 0 remove the entry? (Proposed: yes.)
+- Setting a quantity to 0 removes the entry (decided 2026-12-24).

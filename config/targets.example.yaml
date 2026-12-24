@@ -1,6 +1,7 @@
 # Example daily targets. Copy this file to targets.yaml and put your own numbers in it.
 # targets.yaml is gitignored, so your personal targets stay private.
 # Each target is a daily range (min, max). "floor" is optional: a hard minimum.
+# Sodium is the exception: it has a max only.
 calories_kcal:
   min: 2000
   max: 2200
@@ -18,3 +19,5 @@ fibre_g:
   min: 25
   max: 40
   floor: 20
+sodium_mg:  # WHO limit: 2000 mg/day, about 5 g salt
+  max: 2000
